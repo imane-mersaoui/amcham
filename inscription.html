@@ -82,17 +82,34 @@
 
 <section class="form-section" id="inscription">
   <div class="container">
-    <h2 class="title reveal">Formulaire d'inscription</h2>
+    <h2 class="title reveal">Membership application form</h2>
+    <p class="lead text-center reveal" style="margin:-10px auto 40px;max-width:720px">To become a member, kindly fill out the membership application form below.</p>
     <form class="form reveal" data-demo novalidate>
-      <div class="form-row"><label for="i-nom">Nom et prénom</label><input id="i-nom" name="nom" placeholder="Lorem epsum" required></div>
-      <div class="form-row"><label for="i-tel">Téléphone</label><div class="phone-field"><input id="i-tel" name="tel" type="tel" placeholder="(+213)" pattern="[0-9+ ()-]{8,}" required><img src="assets/img/flag-dz.png" alt="DZ"></div></div>
-      <div class="form-row"><label for="i-email">Email</label><input id="i-email" name="email" type="email" placeholder="Lorem@epsum.com" required></div>
-      <div class="form-row"><label for="i-ent">Nom de l’entreprise</label><input id="i-ent" name="entreprise" placeholder="Lorem company" required></div>
-      <div class="form-row"><label for="i-adr">Adresse de l’entreprise</label><input id="i-adr" name="adresse" placeholder="Lorem epsum, Alger" required></div>
-      <div class="form-row"><label for="i-objet">Objet de la demande</label><input id="i-objet" name="objet" placeholder="Lorem epsum"></div>
-      <div class="form-row"><label for="i-msg">Message</label><textarea id="i-msg" name="message" placeholder="Votre message ..."></textarea></div>
-      <div class="form-actions"><button type="submit" class="btn btn--red">Valider</button></div>
-      <div class="form-success" role="status">Merci ! Votre demande d'adhésion a bien été envoyée.</div>
+      <div class="form-grid">
+        <div class="form-row"><label for="i-name">Name and title</label><input id="i-name" name="name" type="text" placeholder="Full name, job title" required></div>
+        <div class="form-row"><label for="i-company">Company name</label><input id="i-company" name="company" type="text" placeholder="Company" required></div>
+        <div class="form-row"><label for="i-shareholders">Name of shareholder(s)</label><input id="i-shareholders" name="shareholders" type="text" placeholder="Shareholder(s)"></div>
+        <div class="form-row"><label for="i-employees">Number of employees</label><input id="i-employees" name="employees" type="number" placeholder="e.g. 25" required></div>
+        <div class="form-row form-row--full"><label for="i-address">Address</label><input id="i-address" name="address" type="text" placeholder="Street, city" required></div>
+        <div class="form-row"><label for="i-tel">Telephone</label><div class="phone-field"><input id="i-tel" name="tel" type="tel" placeholder="(+213)" pattern="[0-9+ ()-]{8,}" required><img src="assets/img/flag-dz.png" alt="DZ"></div></div>
+        <div class="form-row"><label for="i-fax">Fax</label><input id="i-fax" name="fax" type="tel" placeholder="(+213)"></div>
+        <div class="form-row"><label for="i-email">E-mail</label><input id="i-email" name="email" type="email" placeholder="name@company.com" required></div>
+        <div class="form-row"><label for="i-website">Website</label><input id="i-website" name="website" type="url" placeholder="https://"></div>
+        <div class="form-row form-row--full"><label for="i-activity">Business activity</label><input id="i-activity" name="activity" type="text" placeholder="Sector, products, services" required></div>
+        <div class="form-row"><label for="i-capital">Share capital</label><input id="i-capital" name="capital" type="text" placeholder="DZD" required></div>
+        <div class="form-row"><label for="i-turnover">Turnover</label><input id="i-turnover" name="turnover" type="text" placeholder="DZD" required></div>
+      </div>
+      <fieldset class="form-row form-cats"><legend>Please check the appropriate category</legend>
+        <label class="cat"><input type="radio" name="category" value="us-corporate" checked> U.S. Company — Corporate Membership</label>
+        <label class="cat"><input type="radio" name="category" value="us-noncorporate"> U.S. Company — Non-corporate Membership</label>
+        <label class="cat"><input type="radio" name="category" value="dz-agent"> Algerian Company — Agent / major brand distributor</label>
+        <label class="cat"><input type="radio" name="category" value="not-established"> Company not yet established in Algeria</label>
+        <label class="cat"><input type="radio" name="category" value="other"> Other (please specify)</label>
+        <input name="category_other" placeholder="If other, please specify">
+      </fieldset>
+      <div class="form-row"><label for="i-reasons">Reasons which motivate your membership to the American Chamber of Commerce in Algeria</label><textarea id="i-reasons" name="reasons" placeholder="Your reasons ..." required></textarea></div>
+      <div class="form-actions"><button type="submit" class="btn btn--red">Send</button></div>
+      <div class="form-success" role="status">Thank you! Your membership application has been sent.</div>
     </form>
   </div>
 </section>

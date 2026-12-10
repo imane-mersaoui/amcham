@@ -545,3 +545,46 @@ p, .check-list li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 
 .obj-card .check-list li, .service-card p { text-align: left; }
 .committees-grid { margin-top: 80px; }
+
+/* Logos membres : format uniforme */
+.logos { gap: 24px 24px; max-width: 1080px; }
+.logos img, .logos img.logo-wide { width: 160px; height: 80px; max-width: none; object-fit: contain; }
+@media (max-width: 700px) { .logos { gap: 14px; } .logos img, .logos img.logo-wide { width: 130px; height: 65px; } }
+
+/* Contenu récupéré amcham-dz.org : articles, tarifs, objectifs, formulaires */
+.article__inner { max-width: 860px; }
+.article__back { display: inline-block; font-size: 14px; color: var(--green-dark); margin-bottom: 26px; }
+.article__back:hover { text-decoration: underline; }
+.article h1.title { font-size: 34px; line-height: 1.35; margin: 6px 0 30px; text-align: left; }
+.article__img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 12px; margin-bottom: 36px; }
+.article__body p { font-size: 16px; line-height: 1.9; margin-bottom: 18px; }
+.article__body .article__lead { font-weight: 600; font-size: 18px; color: var(--blue); }
+.article__body h2 { font-size: 21px; color: var(--blue); margin: 34px 0 14px; text-transform: none; }
+.article__body h3 { font-size: 17px; color: var(--red); margin: 22px 0 10px; }
+.article__body .check-list { margin: 0 0 22px; }
+.article__body .check-list li { text-align: left; }
+.article__foot { margin-top: 44px; }
+.tier-price { font-size: 34px !important; font-weight: 700; color: var(--blue); line-height: 1.2 !important; margin-bottom: 18px; text-align: center !important; }
+.tier-price small { display: block; font-size: 13px; font-weight: 500; color: var(--text); letter-spacing: .04em; text-transform: uppercase; margin-top: 6px; }
+.tiers-grid { margin-top: 40px; }
+.objectives-grid { grid-template-columns: repeat(4, 1fr); margin-top: 60px !important; }
+.objectives-grid .obj-card p { text-align: left; font-size: 15px; line-height: 1.8; }
+.vision-motto { text-align: center; font-weight: 600; font-size: 20px; color: var(--red); margin-top: 18px; position: relative; }
+.vision-motto span { color: var(--blue); margin: 0 10px; }
+.form-row--full { grid-column: 1 / -1; }
+.form-cats { border: 0; padding: 0; margin: 10px 0 24px; display: grid; gap: 10px; }
+.form-cats legend { font-weight: 600; margin-bottom: 12px; }
+.form-cats .cat { display: flex; gap: 10px; align-items: center; font-size: 15px; cursor: pointer; }
+.form-cats .cat input { width: auto; margin: 0; accent-color: var(--red); }
+@media (max-width: 1100px) { .objectives-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .objectives-grid { grid-template-columns: 1fr; } .article h1.title { font-size: 26px; } .vision-motto span { display: block; height: 0; overflow: hidden; } }
+.vision-motto { margin: 22px 0 56px; }
+.objectives-grid .obj-card p { text-align: center; text-align-last: center; hyphens: none; }
+.form-cats { gap: 4px; }
+.form-cats .cat { margin: 0 !important; padding: 6px 0; font-weight: 500; }
+.article__body .article__lead { text-align: left; }
+@media (max-width: 700px) { .article__body p { text-align: left; } }
+
+.article__img--small { width: auto; max-width: 100%; max-height: none; display: block; margin: 0 auto 36px; }
+.article__fig { margin: 10px 0 26px; text-align: center; }
+.article__fig img { display: inline-block; max-width: 100%; border-radius: 12px; }

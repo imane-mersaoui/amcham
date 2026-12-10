@@ -18,6 +18,7 @@ Site statique (HTML/CSS/JS, sans dépendance) réalisé d'après les maquettes P
 | `inscription.html` | Inscription.pdf (bouton « Become member ») |
 | `404.html` | Error page.pdf |
 | `services.html` | Document « AmCham Web Content » — Services (membres / non-membres) |
+| `article-*.html` | 4 articles récupérés de l'ancien site amcham-dz.org (Wayback Machine) |
 | `doing-business.html` | Document « AmCham Web Content » — Doing Business (8 rubriques + formulaire d'opportunités) |
 
 ## Lancer en local
@@ -38,6 +39,7 @@ Puis ouvrir http://localhost:8080. Les fichiers peuvent aussi être ouverts dire
 
 - Les formulaires (contact, inscription) affichent un message de confirmation mais **n'envoient rien** :
   à brancher sur un backend ou un service d'e-mail.
-- Les textes « Lorem ipsum » des maquettes sont conservés tels quels.
+- Images des articles : récupérées de la Wayback Machine dans `assets/img/news/` (petites vignettes 345 px, sauf l'Ambassadrice en 600 px). L'article « Conférence propriété intellectuelle » garde une photo provisoire : ses photos d'origine ne sont pas archivées.
+- Tarifs (Tiers), téléphone, e-mail et code postal : à confirmer par le client.
 - La vidéo « Watch Video » est un emplacement vide à remplacer.
 - Liens « Legal » et « FAQs » du pied de page à définir.
