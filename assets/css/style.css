@@ -205,10 +205,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--blue); color: #fff; padding: 64px 0 0; }
 .site-footer .container { max-width: var(--container); }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.25fr; gap: 56px; padding: 0 0 50px; align-items: start; }
+.footer-grid { display: grid; grid-template-columns: minmax(190px, 1fr) auto auto auto auto; gap: clamp(24px, 3vw, 44px); padding: 0 0 50px; align-items: start; }
 .footer-brand img { width: 58px; height: 58px; border-radius: 50%; background: #fff; padding: 3px; margin-bottom: 26px; }
 .footer-brand p { font-size: 14px; line-height: 1.7; max-width: 320px; text-align: justify; }
-.site-footer h4 { font-weight: 600; font-size: 18px; margin: 6px 0 22px; }
+.site-footer h4 { white-space: nowrap; font-weight: 600; font-size: 18px; margin: 6px 0 22px; }
 .site-footer li { font-size: 14px; line-height: 1.5; margin-bottom: 14px; }
 .site-footer li a:hover { text-decoration: underline; }
 .footer-contact li { line-height: 1.6; }
