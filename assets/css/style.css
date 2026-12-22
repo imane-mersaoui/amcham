@@ -574,3 +574,10 @@ p, .check-list li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .article__fig img { display: inline-block; max-width: 100%; border-radius: 12px; }
 .post a { display: block; color: inherit; }
 .post a:hover h4 { text-decoration: underline; }
+.article__gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 34px; }
+.article__gallery img { width: 100%; border-radius: 12px; display: block; }
+.article__body .article__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 28px; }
+.article__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
+.article__src { color: var(--green-dark); font-size: 14px; display: inline-flex; gap: 10px; align-items: center; }
+.article__src:hover { text-decoration: underline; }
+@media (max-width: 700px) { .article__gallery, .article__body .article__cols { grid-template-columns: 1fr; } }

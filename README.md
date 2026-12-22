@@ -18,7 +18,7 @@ Site statique (HTML/CSS/JS, sans dépendance) réalisé d'après les maquettes P
 | `inscription.html` | Inscription.pdf (bouton « Become member ») |
 | `404.html` | Error page.pdf |
 | `services.html` | Document « AmCham Web Content » — Services (membres / non-membres) |
-| `article-*.html` | 4 articles récupérés de l'ancien site amcham-dz.org (Wayback Machine) |
+| `article-*.html` | 8 articles : 4 récupérés de l'ancien site (Wayback Machine), 4 repris des posts LinkedIn d'AmCham |
 | `doing-business.html` | Document « AmCham Web Content » — Doing Business (8 rubriques + formulaire d'opportunités) |
 
 ## Lancer en local
