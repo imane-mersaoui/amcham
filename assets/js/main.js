@@ -53,16 +53,6 @@ document.addEventListener("DOMContentLoaded", () => {
     hero.querySelector("[data-next]")?.addEventListener("click", () => show(1));
   });
 
-  // Modal vidéo
-  const modal = document.querySelector(".modal");
-  document.querySelectorAll("[data-video]").forEach((btn) =>
-    btn.addEventListener("click", (e) => { e.preventDefault(); modal?.classList.add("open"); })
-  );
-  modal?.addEventListener("click", (e) => {
-    if (e.target === modal || e.target.classList.contains("modal__close")) modal.classList.remove("open");
-  });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") modal?.classList.remove("open"); });
-
   // Formulaires (démo côté client — à brancher sur un backend)
   document.querySelectorAll("form[data-demo]").forEach((form) => {
     form.addEventListener("submit", (e) => {

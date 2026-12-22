@@ -32,7 +32,7 @@ Puis ouvrir http://localhost:8080. Les fichiers peuvent aussi être ouverts dire
 ## Structure
 
 - `assets/css/style.css` — styles (couleurs de la charte dans `:root`, responsive inclus)
-- `assets/js/main.js` — menu mobile, sliders, animations, modal vidéo, formulaires
+- `assets/js/main.js` — menu mobile, sliders, animations, formulaires
 - `assets/img/` — photos et logos extraits des maquettes ; `logos/` = logos des membres
 
 ## À compléter
@@ -41,5 +41,4 @@ Puis ouvrir http://localhost:8080. Les fichiers peuvent aussi être ouverts dire
   à brancher sur un backend ou un service d'e-mail.
 - Images des articles : récupérées de la Wayback Machine dans `assets/img/news/` (petites vignettes 345 px, sauf l'Ambassadrice en 600 px). L'article « Conférence propriété intellectuelle » garde une photo provisoire : ses photos d'origine ne sont pas archivées.
 - Tarifs (Tiers), téléphone, e-mail et code postal : à confirmer par le client.
-- La vidéo « Watch Video » est un emplacement vide à remplacer.
 - Liens « Legal » et « FAQs » du pied de page à définir.

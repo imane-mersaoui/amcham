@@ -66,10 +66,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 .btn--green { background: var(--green); }
 .btn--green-dark { background: var(--green-dark); }
 .btn--sm { height: 42px; font-size: 13.7px; padding: 0 16px; }
-.btn--ghost { background: transparent; padding: 0; height: auto; }
-.btn--ghost:hover { box-shadow: none; }
-.btn--ghost .play { width: 22px; height: 22px; border: 1.5px solid #fff; border-radius: 50%; display: grid; place-items: center; }
-.btn--ghost .play svg { width: 7px; height: 8px; fill: #fff; margin-left: 2px; }
 
 /* ---------- Header ---------- */
 .topbar { height: 11px; background: var(--blue); }
@@ -156,13 +152,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 .brief__main img { height: 480px; }
 .brief__side { display: grid; gap: 24px; }
 .brief__side img { height: 260px; }
-.play-btn {
-  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  width: 46px; height: 46px; border-radius: 50%; background: #fff; border: 0; cursor: pointer;
-  display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.2); transition: transform .2s;
-}
-.play-btn:hover { transform: translate(-50%, -50%) scale(1.1); }
-.play-btn svg { width: 14px; fill: var(--red); margin-left: 3px; }
 
 /* ---------- Logos membres ---------- */
 .logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 40px 50px; max-width: 1000px; margin: 0 auto; }
@@ -359,11 +348,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.visible { opacity: 1; transform: none; }
 
-/* ---------- Modal vidéo ---------- */
-.modal { position: fixed; inset: 0; background: rgba(10,9,61,.8); display: none; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
-.modal.open { display: flex; }
-.modal__box { width: min(900px, 100%); aspect-ratio: 16/9; background: #000; border-radius: 12px; position: relative; display: grid; place-items: center; color: #fff; }
-.modal__close { position: absolute; top: -44px; right: 0; background: none; border: 0; color: #fff; font-size: 34px; cursor: pointer; }
 
 /* =========================================================
    Responsive
